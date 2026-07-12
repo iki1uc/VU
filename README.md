@@ -1,23 +1,22 @@
-# iki1uc – ROOT
+# VU – Verständnis‑Modul
 
-## Zweck
-Dieses Repository bildet den Ursprung der gesamten Struktur.  
-Es stellt die öffentliche Identität des Systems bereit und dient  
-als Einstiegspunkt für alle Module, Achsen und Bereiche.
+VU ist ein Modul innerhalb des iki1uc‑Systems, das eingehende System‑Signale interpretiert und daraus klare Bedeutungen erzeugt.
 
-## Identität
-- CORE: iki1uc  
-- VERSION: 1.0  
-- CODE: RAW  
-- LAGE: ROOT / Creator / NC  
-- STATUS: Online  
+## Modul‑Zweck
+VU wandelt Rohsignale aus RIZ, GhostScan und Orbit in verständliche System‑Informationen um, die von WEI2, Index, Markt und Börse genutzt werden können.
 
-## Inhalt
-- index.html – öffentliche Landing‑Page  
-- ID.html – Identitätsdarstellung  
-- visual/ – Visualisierungen  
-- modules/ – Verlinkte System‑Repos  
+## Modul‑Funktionen
+- Interpretation von Aktion‑Signalen  
+- Interpretation von Reaktions‑Signalen  
+- Interpretation von Nutzen‑Signalen  
+- Weitergabe der Bedeutung an Index, Markt und Börse  
 
-## Hinweis
-Dieses Repository enthält keine Engine‑Mechanismen.  
-Es dient ausschließlich der öffentlichen Darstellung und Struktur.
+## Modul‑Position
+VU befindet sich zwischen:
+- RIZ (Signal‑Erzeugung)
+- WEI2 (Gewichtung)
+- Index (Kandidaten‑Bewertung)
+- Markt/Börse (System‑Reaktion)
+
+## Modul‑Status
+VU ist aktiv und bereit für die Verarbeitung von System‑Signalen.
